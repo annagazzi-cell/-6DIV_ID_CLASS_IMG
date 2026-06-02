@@ -1,0 +1,1 @@
+# -6DIV_ID_CLASS_IMG
